@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1784615773041,
+      "tag": "0000_chemical_roxanne_simpson",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1784634000000,
+      "tag": "0001_remove_demo_transactions",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1784638000000,
+      "tag": "0002_clear_preset_budgets",
+      "breakpoints": true
+    }
+  ]
+}
